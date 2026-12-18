@@ -3,7 +3,7 @@
 object Presets {
     val ALL = listOf(
         // 5 penerapan dari pembahasan
-        ServicePreset("FreeLLMAPI", "http://127.0.0.1:3001", Category.AI, "FL", "#7C3AED"),
+        ServicePreset("FreeLLMAPI", "http://localhost:5173/keys", Category.AI, "FL", "#7C3AED"),
         ServicePreset("Lemo Opuscar", "https://github.com/lemolab", Category.AI, "LO", "#2563EB"),
         ServicePreset("Ponytail", "https://github.com/DietrichGebert/ponytail", Category.AI, "PT", "#10A37F"),
         ServicePreset("Agent-Reach", "https://github.com/Panniantong/Agent-Reach", Category.AKUN, "AR", "#F59E0B"),
@@ -25,3 +25,4 @@ object Presets {
     fun forCategory(category: String): List<ServicePreset> =
         ALL.filter { it.category == category && it.url.isNotEmpty() }
 }
+
